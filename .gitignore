@@ -1,0 +1,41 @@
+# macOS
+.DS_Store
+
+# Xcode user data
+xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.moved-aside
+
+# Xcode build products
+DerivedData/
+build/
+Build/
+Products/
+
+# SwiftPM
+.build/
+.swiftpm/
+
+# App bundles and archives
+*.app
+*.ipa
+*.dSYM
+*.dSYM.zip
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/
+fastlane/test_output/
+
+# CocoaPods
+Pods/
+
+# Carthage
+Carthage/Build/
+
+# IDE / editor
+.idea/
+*.swp
+*.swo
