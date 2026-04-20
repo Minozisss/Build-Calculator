@@ -9,20 +9,19 @@ struct SettingDocumentSheet: View {
     // MARK: - Body
     var body: some View {
         NavigationStack {
-            ZStack {
+            ScrollView(showsIndicators: false) {
+                Text(document.description)
+                    .foregroundStyle(.appWhite)
+                    .font(.system(size: 18, weight: .medium))
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .padding(.horizontal, 20)
+                    .padding(.vertical, 12)
+            }
+            .background {
                 Image(.Background.yellow)
                     .resizable()
                     .scaledToFill()
                     .ignoresSafeArea()
-                
-                ScrollView(showsIndicators: false) {
-                    Text(document.description)
-                        .foregroundStyle(.appWhite)
-                        .font(.system(size: 18, weight: .medium))
-                        .frame(maxWidth: .infinity, alignment: .leading)
-                        .padding(.horizontal, 20)
-                        .padding(.vertical, 12)
-                }
             }
             .toolbar {
                 ToolbarItem(placement: .principal) {

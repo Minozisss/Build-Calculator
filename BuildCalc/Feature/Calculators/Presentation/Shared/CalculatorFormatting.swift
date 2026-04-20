@@ -21,6 +21,7 @@ enum CalculatorFormatting {
         formatter.numberStyle = .decimal
         formatter.minimumFractionDigits = 0
         formatter.maximumFractionDigits = maximumFractionDigits
+        formatter.locale = Locale(identifier: "en_US_POSIX")
         
         let formattedValue = formatter.string(from: NSNumber(value: value)) ?? "-"
         

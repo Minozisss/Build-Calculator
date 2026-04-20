@@ -1,12 +1,13 @@
 import SwiftUI
 import SwiftData
 
+// MARK: - App
 @main
 struct BuildCalcApp: App {
-    // MARK: - Properties
+    // MARK: Properties
     private let dependencyContainer: BuildCalcDependencyContainer
     
-    // MARK: - Init
+    // MARK: Init
     init() {
         do {
             self.dependencyContainer = try BuildCalcDependencyContainer()
@@ -15,6 +16,7 @@ struct BuildCalcApp: App {
         }
     }
     
+    // MARK: Body
     var body: some Scene {
         WindowGroup {
             ContentView(dependencyContainer: dependencyContainer)
@@ -23,6 +25,7 @@ struct BuildCalcApp: App {
     }
 }
 
+// MARK: - ContentView
 struct ContentView: View {
     let dependencyContainer: BuildCalcDependencyContainer
     
@@ -38,6 +41,7 @@ struct ContentView: View {
     }
 }
 
+// MARK: - Preview
 #if DEBUG
 #Preview {
     ContentView(dependencyContainer: BuildCalcDependencyContainer.preview())
